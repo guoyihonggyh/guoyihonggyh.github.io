@@ -1,0 +1,7 @@
+Upstream: https://github.com/yaoyao-liu/minimal-light
+Source: html_source_file
+Ref: main
+Tree: dd114c3fef2d97adc1c6b6d46901e0d96ab83a7c
+Fetched: 2026-11-11
+Template license: CC0 1.0 Universal; see LICENSE.template.
+The homepage adapts the official static HTML template and retains its original base CSS.
